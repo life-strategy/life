@@ -1,13 +1,16 @@
+## A simple folder structure for storing files throughout life
+
+
 ```text
 ├── Social activity/
 ├── Media files/
 │   ├── Audio/
 │   ├── Video/
 │   ├── Photo/
-│   └── Records/
 ├── Hobby/
 │   ├── Tennis/
-│   └── Basketball/
+│   ├── Basketball/
+│   └── Books/
 ├── Health/
 │   ├── Teeth/
 │   ├── Body/
